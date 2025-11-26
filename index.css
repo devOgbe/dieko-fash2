@@ -1,0 +1,116 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+.hero_container{
+    background-size: cover;
+    background-image: url(./img1.jpg);
+    background-repeat: no-repeat;
+    width: 100vw;
+    height: 100vh;
+    text-align: center;
+    padding: 10rem;
+    line-height: 2;
+}
+
+.mission-container{
+    text-align: center;
+    margin: 2rem;
+}
+
+.limit-container{
+    text-align: center;
+    margin: 0px auto;
+    margin-bottom: 2rem;
+    width: 400px;
+    height: 100px;
+    padding: 1rem;
+    border-radius: 10px;
+    background-color: bisque;
+}
+
+.cultural-container{
+    text-align: center;
+    margin: 0px auto;
+    margin-bottom: 2rem;
+    width: 400px;
+    height: 100px;
+    padding: 1rem;
+    border-radius: 10px;
+   background-color: bisque;
+}
+
+.authentic-container{
+    text-align: center;
+    margin: 0px auto;
+    margin-bottom: 2rem;
+    width: 400px;
+    height: 100px;
+    padding: 1rem;
+    border-radius: 10px;
+  background-color: bisque;
+}
+
+.how_we_operate{
+    text-align: center;
+    margin-top: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.operation_1{
+    text-align: center;
+    margin: 0px auto;
+    background-color: blanchedalmond;
+    padding: 0.5rem;
+    height: 100px;
+}
+
+.operation_2{
+    text-align: center;
+    margin: 0px auto;
+    background-color: blanchedalmond;
+    padding: 0.5rem;
+    height: 100px;
+}
+
+.operation_3{
+    text-align: center;
+    margin: 0px auto;
+    background-color: blanchedalmond;
+    padding: 0.5rem;
+    height: 100px;
+}
+
+.why_choose_wrapper{
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.why_choose_divs_wrapper{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.choose_div{
+    width: 400px;
+    height: 100px;
+    background-color: bisque;
+    padding: 1rem;
+    margin: 1.5rem;
+}
+
+.among_the_first{
+    margin: 0 auto;
+    text-align: center;
+    line-height: 2;
+}
+
+.footer_div{
+    margin-top: 2rem;
+    text-align: center;
+    line-height: 2;
+    background-color: bisque;
+}
